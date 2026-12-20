@@ -1,21 +1,65 @@
 {
   "name": "webdl",
   "version": "1.0.0",
-  "description": "",
+  "description": "A terminal app that helps to download webpages and (maybe) other media formats.",
   "main": "index.js",
+  "dependencies": {
+    "acorn": "^8.19.2",
+    "acorn-walk": "^8.3.5",
+    "anymatch": "^3.1.3",
+    "arg": "^4.1.3",
+    "balanced-match": "^4.0.4",
+    "binary-extensions": "^2.3.0",
+    "brace-expansion": "^5.1.6",
+    "braces": "^3.0.3",
+    "chokidar": "^3.6.0",
+    "commander": "^15.1.0",
+    "create-require": "^1.1.1",
+    "debug": "^4.4.3",
+    "diff": "^4.0.4",
+    "fill-range": "^7.1.1",
+    "glob-parent": "^5.1.2",
+    "has-flag": "^3.0.0",
+    "ignore-by-default": "^1.0.1",
+    "is-binary-path": "^2.1.0",
+    "is-extglob": "^2.1.1",
+    "is-glob": "^4.0.3",
+    "is-number": "^7.0.0",
+    "make-error": "^1.3.6",
+    "minimatch": "^10.2.6",
+    "ms": "^2.1.3",
+    "nodemon": "^3.1.14",
+    "normalize-path": "^3.0.0",
+    "picomatch": "^2.3.2",
+    "pstree.remy": "^1.1.8",
+    "readdirp": "^3.6.0",
+    "semver": "^7.8.6",
+    "simple-update-notifier": "^2.0.0",
+    "supports-color": "^5.5.0",
+    "to-regex-range": "^5.0.1",
+    "touch": "^3.1.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.1.2",
+    "undefsafe": "^2.0.5",
+    "undici-types": "^8.9.0",
+    "v8-compile-cache-lib": "^3.0.1",
+    "yn": "^3.1.1"
+  },
+  "devDependencies": {},
   "scripts": {
     "start": "ts-node src/index.ts",
-    "watch": "nodemon ts-node src/index.ts",
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "watch": "nodemon ts-node src/index.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/benjitran2009/webdl.git"
   },
   "keywords": [],
   "author": "",
-  "license": "ISC",
-  "packageManager": "pnpm@10.33.2",
-  "devDependencies": {
-    "commander": "^15.1.0",
-    "nodemon": "^3.1.14",
-    "ts-node": "^10.9.2",
-    "typescript": "^7.1.2"
-  }
+  "license": "MIT",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/benjitran2009/webdl/issues"
+  },
+  "homepage": "https://github.com/benjitran2009/webdl#readme"
 }
