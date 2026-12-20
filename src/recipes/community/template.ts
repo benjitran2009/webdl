@@ -1,3 +1,4 @@
-export default {
-    match: ["example.com"], // Urls to match
-}
+// Submit a pull request to add your own template.
+
+export const match = "example.com";
+export const activator = () => {}; // Function to run
